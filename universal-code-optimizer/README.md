@@ -465,3 +465,14 @@ A: Try different strategy, adjust frequency thresholds
 > "The zstd library optimization saved us 72% storage space in our IoT deployment." - *IoT Engineer*
 
 **Ready to optimize your code to the extreme? Start now! 🚀**
+
+## 🎥 Live Demo & Development
+
+- **🌐 Live Demo**: [https://shinedark.dev/](https://shinedark.dev/) - Interactive showcase with Three.js visualization
+- **📺 Development Stream**: [https://www.twitch.tv/shinedarkmusic](https://www.twitch.tv/shinedarkmusic) - Watch live coding sessions and development process
+
+## 🔗 Project Links
+
+- **Portfolio Integration**: See the optimizer in action within a real React portfolio
+- **Real-time Optimization**: Experience 94.5%+ code reduction with visual feedback
+- **Three.js Visualization**: Dynamic cube rendering showing optimization statistics
